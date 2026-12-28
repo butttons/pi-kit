@@ -22,7 +22,7 @@ import type { Model } from "@earendil-works/pi-ai";
 import type { ExtensionAPI, ProviderModelConfig } from "@earendil-works/pi-coding-agent";
 
 const DEFAULT_BASE = "https://llm.int.exe.xyz";
-// Env overrides (mwt-paseo sets these to route through the reef recorder):
+// Env overrides for custom gateway or recorder routing:
 //   EXE_GATEWAY_BASE=https://reef.int.exe.xyz  — proxy base (default: direct gateway)
 //   REEF_TOKEN=reef-local                      — reef service credential (default: keyless)
 //   REEF_SCENARIO=pi-daily                     — required x-reef-scenario header when behind reef

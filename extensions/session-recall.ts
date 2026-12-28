@@ -525,7 +525,7 @@ export default function sessionRecall(pi: ExtensionAPI): void {
       cwd: Type.Optional(
         Type.String({
           description:
-            "Optional substring filter on the session's project path (e.g. 'pi-kit' or '/Users/yash/Work')",
+            "Optional substring filter on the session's project path (e.g. 'pi-kit' or '~/work')",
         }),
       ),
       maxAgeDays: Type.Optional(
